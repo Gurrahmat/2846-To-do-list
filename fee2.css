@@ -1,0 +1,192 @@
+:root{
+    --bg1:purple;
+    --bg2:blue;
+    --glass:grey;
+    --white:white;
+    --shadow:black;
+    --card:white;
+    --text:black;
+    --complete:brown;
+    --green:green;
+    --green-hover:#014f20;
+    --orange:orange;
+    --orange-hover:#6a4000;
+    --red:red;
+    --red-hover:#740a0a;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,var(--bg1),var(--bg2));
+}
+
+.container{
+   
+     width: 800px;
+    padding: 35px;
+    border-radius:20px;
+    background:var(--glass);
+    backdrop-filter:blur(12px);
+    box-shadow:0 15px 35px var(--shadow);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+h1{
+    text-align:center;
+    color:var(--white);
+    letter-spacing:2px;
+    text-shadow:0 0 10px var(--white);
+      font-size: 42px;
+    margin-bottom: 30px;
+}
+
+input{
+    width: 75%;
+    height: 55px;
+    padding: 15px;
+    font-size: 20px;
+    border-radius: 12px;
+    border:none;
+    outline:none;
+   
+}
+
+input:focus{
+    box-shadow:0 0 10px var(--white);
+}
+
+#addBtn{
+    width: 22%;
+    height: 55px;
+    font-size: 18px;
+    border-radius: 12px;
+    padding:12px;
+    border:none;
+    background:var(--green);
+    color:var(--white);
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#addBtn:hover{
+    background:var(--green-hover);
+    transform:scale(1.05);
+}
+
+ul{
+    list-style: none;
+    margin-top: 20px;
+}
+
+li{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding: 15px;
+    font-size: 18px;
+    min-height: 60px;
+    background:var(--card);
+    margin:12px 0;
+    border-radius:12px;
+    box-shadow:0 5px 12px rgba(0,0,0,.2);
+    transition:.3s;
+    animation:slideIn .4s ease;
+}
+
+li:hover{
+    transform:translateX(8px);
+}
+
+li span{
+    flex:1;
+    color:var(--text);
+    word-break:break-word;
+}
+
+li input[type="checkbox"]{
+    width: 22px;
+    height: 22px;
+    accent-color:var(--green);
+}
+
+li button{
+    padding: 10px 16px;
+    font-size: 16px;
+    border:none;
+    border-radius:8px;
+    color:var(--white);
+    cursor:pointer;
+    transition:.3s;
+}
+
+li button:nth-of-type(1){
+    background:var(--orange);
+}
+
+li button:nth-of-type(1):hover{
+    background:var(--orange-hover);
+    transform:scale(1.05);
+}
+
+li button:nth-of-type(2){
+    background:var(--red);
+}
+
+li button:nth-of-type(2):hover{
+    background:var(--red-hover);
+    transform:scale(1.05);
+}
+
+.completed span{
+    text-decoration:line-through;
+    color:var(--complete);
+    opacity:.7;
+}
+
+@keyframes slideIn{
+    from{
+        opacity:0;
+        transform:translateY(-15px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
